@@ -1,0 +1,44 @@
+.helpdeskContainer {
+    position: fixed;
+    top: 12vh;
+    padding: 0.5rem;
+    left: 10vw;
+    margin-left: 50vw;
+    margin-right: 5vw;
+    border: solid #b3b3e4 0.5px;
+    border-radius: 5px;
+    z-index: 1000;
+    background-color: white;
+}
+
+.resourceLabel {
+    font-weight: 300;
+    font-size: 0.8rem;
+}
+
+.resourceButton {
+    margin-top: 1rem;
+    padding-top: 0.6rem;
+    padding-right: 2rem;
+    padding-left: 0.5rem;
+    padding-bottom: 0.6rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: rgb(60, 60, 132);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resourceButton:hover {
+    cursor: pointer;
+    border: solid blue 1px;
+    border-radius: 8px;
+    background-color: rgb(236, 236, 240);
+}
+
+.bodyContainerResources {
+    display: flex;
+    gap: 2rem;
+    margin: 1rem;
+}

@@ -1,0 +1,74 @@
+.patmentContainer {
+    position: fixed;
+    top: 10vh;
+    padding: 0.5rem;
+    left: 10vw;
+    margin-left: 1rem;
+    margin-right: 10vw;
+    border: solid rgb(179, 179, 228) 0.5px;
+    border-radius: 5px;
+    z-index: 1000;
+    background-color: white;
+}
+
+.footer {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.7rem;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bodyContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-auto-flow: column;
+}
+
+.bodyContainerResources {
+    display: flex;
+    gap: 2rem;
+    margin: 1rem;
+}
+
+.resourceLabel {
+    font-weight: 300;
+    font-size: 0.8rem;
+}
+
+.resourceButton {
+    margin-top: 1rem;
+    padding-top: 0.6rem;
+    padding-right: 2rem;
+    padding-left: 0.5rem;
+    padding-bottom: 0.6rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: rgb(60, 60, 132);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resourceButton:hover {
+    cursor: pointer;
+    border: solid blue 1px;
+    border-radius: 8px;
+    background-color: rgb(236, 236, 240);
+}
+
+.buttonHeading {
+    padding: 0;
+    margin: 0;
+    justify-self: center;
+    align-self: center;
+    min-width: 10px;
+    font-size: 0.8rem;
+}
+
+.line {
+    border: solid lightblue 1px;
+    margin-top: 1rem;
+}

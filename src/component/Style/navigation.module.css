@@ -1,0 +1,129 @@
+.navContainer {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    justify-content: space-between;
+    align-items: baseline;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: white;
+    height: 10vh;
+}
+
+.logoLink {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 24px;
+    align-items: center;
+    color: black;
+}
+
+.navButtonContainers {
+    width: 55%;
+}
+
+.navButton {
+    border: none;
+    margin-left: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 16px;
+    background-color: white;
+    transition: color 0.5s;
+    font-weight: 500;
+}
+
+.navButton:hover {
+    border-bottom: solid blue 2px;
+    cursor: pointer;
+    color: blue;
+}
+
+.sideOptionsButton {
+    width: 30%;
+    display: flex;
+    justify-content: space-around;
+    gap: 3px;
+}
+
+
+
+
+.mobileNavbarContainer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    justify-content: space-between;
+    align-items: baseline;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: white;
+    height: 10vh;
+}
+
+.mobileMenuContainer {
+    border: solid rgb(179, 179, 228) 0.5px;
+    border-radius: 5px;
+    position: fixed;
+    top: 10vh;
+    left: 0;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: white;
+    height: 200vh;
+    overflow: scroll;
+}
+
+.mobileContainerBody{
+   margin: 1rem;
+}
+
+.optionHeading {
+   margin: 1rem;
+   font-weight: 200;
+}
+.line {
+    border: solid blue 1px;
+}
+
+
+
+/* Responsive */
+@media(min-width:1025px) {
+    .navContainer {
+        display: flex;
+    }
+
+    .mobileNavbarContainer {
+        display: none !important;
+    }
+}
+
+@media(max-width:1024px) {
+    .navContainer {
+        display: none !important;
+    }
+
+    .mobileNavbarContainer {
+        display: flex;
+    }
+}
